@@ -1,0 +1,127 @@
+
+#octo-studio{--bg:light-dark(#ffffff,#1e202a);--soft:light-dark(#f6f7fb,#262935);--board:light-dark(#f8f9fd,#181a23);--dots:light-dark(#dce0ed,#363846);--fg:light-dark(#1d2439,#f0f2fa);--dim:light-dark(#606c83,#afb8ca);--border:light-dark(#e4e7ef,#363a49);--ink:light-dark(#6049cf,#b9aeff);--wash:light-dark(#eeebff,#373057);--hot:light-dark(#5d46cf,#5d46cf);--leaf:light-dark(#087a65,#64d7b7);--mint:light-dark(#e6f7f0,#193e36);--gold:light-dark(#925012,#ffca85);--sun:light-dark(#fff5df,#463621);--wire:light-dark(#b2bdce,#646e85);--curve:13px;--shade:0 3px 9px #1925500a;position:relative;container-type:inline-size;background:var(--bg);color:var(--fg);font:13px/1.5 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;border:1px solid var(--border);border-radius:16px;overflow:hidden;font-variant-numeric:tabular-nums}
+#octo-studio *{box-sizing:border-box}
+#octo-studio :is(h1,h2,h3,p){margin:0;line-height:1.5;color:inherit}
+#octo-studio h2{font-size:18px;font-weight:650}
+#octo-studio h3{font-size:14px;font-weight:600}
+#octo-studio button,#octo-studio input,#octo-studio select,#octo-studio textarea{font:inherit;color:inherit;min-width:0}
+#octo-studio button{border:1px solid transparent;background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px;line-height:1.4;padding:6px 8px;border-radius:8px;transition:background .16s,box-shadow .16s}
+#octo-studio button:hover{background:var(--soft);color:var(--ink)}
+#octo-studio svg.ic{width:16px;height:16px;flex:none;vertical-align:-3px}
+#octo-studio .row,#octo-studio .between,#octo-studio .cluster{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#octo-studio .between{justify-content:space-between}
+#octo-studio .cluster{gap:4px}
+#octo-studio .mini,#octo-studio small{font-size:12px;color:var(--dim)}
+#octo-studio .banner{display:flex;align-items:center;gap:15px;flex-wrap:wrap;padding:13px 16px;min-height:58px;border-bottom:1px solid var(--border);padding-right:65px}
+#octo-studio .logo{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;letter-spacing:.4px}
+#octo-studio .topic{border-left:1px solid var(--border);padding-left:16px;font-weight:550;font-size:14px}
+#octo-studio .sample{font-size:11px;letter-spacing:.6px;padding:3px 8px;border-radius:5px;background:var(--soft);color:var(--dim)}
+#octo-studio .area{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(317px,34%);align-items:stretch}
+#octo-studio .rail{border-right:1px solid var(--border);padding:12px 7px;display:flex;gap:7px;flex-direction:column}
+#octo-studio .rail button{flex-direction:column;gap:3px;font-size:11px;color:var(--dim);padding:10px 1px}
+#octo-studio .rail .ic{width:19px;height:19px}
+#octo-studio button[aria-pressed=true]:not(.node),#octo-studio .rail button:hover{color:var(--ink);background:var(--wash);font-weight:600}
+#octo-studio .map{background:radial-gradient(var(--dots) .9px,transparent 1px) 0 0/16px 16px,var(--board);min-width:0;padding:14px;display:flex;flex-direction:column;gap:12px}
+#octo-studio .tool{background:var(--bg);box-shadow:var(--shade);border:1px solid var(--border);padding:3px;border-radius:10px}
+#octo-studio .tool button{font-size:12px;padding:6px 9px}
+#octo-studio .paper{border:1px solid var(--border);background:var(--bg);box-shadow:0 1px 2px #27334b08}
+#octo-studio .primary{background:var(--hot);color:#fff;font-weight:550;padding:8px 11px}
+#octo-studio .primary:hover{background:#4b35b4;color:white}
+#octo-studio .tint{background:var(--wash);color:var(--ink);font-weight:550}
+#octo-studio .link{color:var(--ink);font-size:12px;padding:4px 3px}
+#octo-studio .graph{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:16%;row-gap:46px;align-items:center;padding:7px 2%;margin:auto 0;isolation:isolate}
+#octo-studio .wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1;pointer-events:none}
+#octo-studio .node{position:relative;display:block;text-align:left;justify-self:center;padding:10px 12px;max-width:100%;width:var(--nw,95%);background:var(--bg);border:1px solid color-mix(in srgb,var(--tone) 24%,var(--border));border-radius:var(--curve);box-shadow:var(--shade);overflow-wrap:anywhere;color:var(--fg);font-size:13px}
+#octo-studio .node:hover{background:var(--bg);border-color:var(--tone);color:var(--fg);box-shadow:0 4px 12px #33315b16}
+#octo-studio .node[aria-pressed=true]{border-color:var(--tone);box-shadow:0 0 0 1px var(--tone),0 0 0 5px color-mix(in srgb,var(--tone) 12%,transparent),var(--shade)}
+#octo-studio .node .nt{color:var(--tone);font-size:11px;display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-weight:600}
+#octo-studio .nt .ic{width:14px;height:14px}
+#octo-studio .node strong{display:block;margin:5px 0 3px;font-weight:650;line-height:1.45;font-size:var(--nf,14px)}
+#octo-studio .node .caption{display:block;font-size:12px;line-height:1.4;color:var(--dim)}
+#octo-studio .node.origin{grid-column:1/-1;width:var(--nw,59%);background:var(--tone);color:white;padding:12px 16px;box-shadow:0 5px 14px #4230b32b}
+#octo-studio .origin .nt,#octo-studio .origin .caption{color:#ffffffde}
+#octo-studio .origin strong{margin-bottom:0}
+#octo-studio .flag{color:var(--gold);background:var(--sun);font-size:11px;margin-top:7px;display:flex;gap:4px;align-items:center;padding:4px 6px;border-radius:5px}
+#octo-studio .flag .ic{height:13px;width:13px}
+#octo-studio .bar{height:4px;border-radius:9px;background:var(--border);margin-top:9px;overflow:hidden}
+#octo-studio .bar div{height:100%;border-radius:9px;background:var(--tone,var(--ink))}
+#octo-studio .cross{position:absolute;transform:translate(-50%,-50%);background:var(--bg);border:1px dashed var(--ink);color:var(--ink);font-size:11px;padding:4px 6px;z-index:2;border-radius:8px}
+#octo-studio .legend{font-size:11px;color:var(--dim)}
+#octo-studio .legend i{display:inline-block;width:17px;border-top:2px solid var(--wire);vertical-align:3px;margin-right:4px}
+#octo-studio .legend i.dashed{border-color:var(--ink);border-top-style:dashed}
+#octo-studio .inspector{min-width:0;padding:17px 16px 14px;border-left:1px solid var(--border);overflow-wrap:anywhere}
+#octo-studio .state{font-size:11px;padding:2px 7px;border-radius:6px;color:var(--leaf);background:var(--mint);font-weight:500}
+#octo-studio .state.idle{background:var(--sun);color:var(--gold)}
+#octo-studio .heading{margin:7px 0 12px;font-size:20px}
+#octo-studio .tabs{display:flex;gap:15px;flex-wrap:wrap;border-bottom:1px solid var(--border);margin-bottom:14px}
+#octo-studio .tabs button{font-size:13px;padding:7px 0 10px;border-radius:0;border-bottom:2px solid transparent;color:var(--dim)}
+#octo-studio .tabs button[aria-pressed=true]{background:transparent;border-bottom-color:var(--ink);color:var(--ink)}
+#octo-studio .memo{background:var(--sun);color:var(--gold);padding:10px 12px;border-radius:9px;line-height:1.6;margin-bottom:14px}
+#octo-studio .memo b{font-size:12px;display:flex;gap:5px;align-items:center;margin-bottom:2px}
+#octo-studio .block{background:var(--bg);border:1px solid var(--border);border-radius:11px;padding:12px;margin:10px 0}
+#octo-studio .task{display:flex;gap:9px;align-items:flex-start}
+#octo-studio .task b{font-size:13px;font-weight:600}
+#octo-studio .task .ic{color:var(--ink);margin-top:2px}
+#octo-studio .task .info{flex:1;min-width:0}
+#octo-studio .task small{display:block;margin:3px 0 7px}
+#octo-studio .events{margin-top:12px}
+#octo-studio .event{display:grid;grid-template-columns:22px 1fr;column-gap:8px;padding-bottom:14px;position:relative}
+#octo-studio .event:not(:last-child):before{content:"";position:absolute;left:10px;top:18px;bottom:-2px;width:1px;background:var(--border)}
+#octo-studio .glyph{width:22px;height:22px;display:grid;place-items:center;background:var(--wash);color:var(--ink);border-radius:50%;z-index:1}
+#octo-studio .glyph.done{color:var(--leaf);background:var(--mint)}
+#octo-studio .glyph .ic{width:13px;height:13px}
+#octo-studio .event b{font-weight:600;font-size:12px}
+#octo-studio .event time{font-size:11px;color:var(--dim)}
+#octo-studio .event p{font-size:12px;color:var(--dim);margin-top:2px;white-space:pre-wrap}
+#octo-studio .sep{margin:16px 0 10px}
+#octo-studio .field{display:grid;gap:5px;margin:10px 0;min-width:0;color:var(--dim);font-size:12px}
+#octo-studio :is(input,textarea,select){width:100%;border:1px solid var(--wire);border-radius:7px;padding:7px 8px;background:var(--bg);font-size:13px;color:var(--fg)}
+#octo-studio textarea{resize:vertical;line-height:1.6}
+#octo-studio .dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(124px,1fr));gap:6px}
+#octo-studio .dates .field{margin:2px 0}
+#octo-studio form .row{margin-top:12px}
+#octo-studio .dot{display:inline-block;width:16px;height:16px;border-radius:50%}
+#octo-studio .page{background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:16px;overflow-wrap:anywhere}
+#octo-studio .page h2{margin-bottom:15px}
+#octo-studio .page .item{padding:12px 0;border-bottom:1px solid var(--border)}
+#octo-studio .page .item:last-child{border-bottom:none}
+#octo-studio .prose{margin:10px 0 16px;white-space:pre-wrap}
+#octo-studio .prose small{display:block;margin-bottom:3px}
+#octo-studio .subtle{background:var(--soft);padding:10px;border-radius:8px;margin:10px 0}
+#octo-studio .compare{border-collapse:collapse;width:100%;margin-bottom:14px;table-layout:fixed}
+#octo-studio .compare :is(th,td){text-align:left;padding:8px 3px;border-bottom:1px solid var(--border);font-size:12px}
+#octo-studio .compare th{font-weight:600}
+#octo-studio .schedule{display:grid;gap:8px;margin-top:10px}
+#octo-studio .track{height:12px;background:var(--soft);border-radius:3px}
+#octo-studio .track div{height:100%;background:var(--ink);border-radius:3px}
+#octo-studio .back{display:none}
+@container(max-width:915px){
+ #octo-studio .area{grid-template-columns:minmax(0,1fr) minmax(288px,40%)}
+ #octo-studio .rail{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;padding:6px 10px;gap:3px;border-right:0;border-bottom:1px solid var(--border)}
+ #octo-studio .rail button{flex-direction:row;padding:7px 9px;gap:5px;font-size:12px}
+ #octo-studio .rail .ic{width:15px;height:15px}
+ #octo-studio .map{padding:11px}
+ #octo-studio .inspector{padding:14px 12px}
+ #octo-studio .tabs{gap:12px}
+ #octo-studio .node{padding:9px}
+}
+@container(max-width:686px){
+ #octo-studio .area{display:block}
+ #octo-studio .banner{gap:6px 12px;padding:10px 11px}
+ #octo-studio .inspector{border:0;border-top:1px solid var(--border)}
+ #octo-studio .graph{row-gap:36px}
+ #octo-studio .back{display:inline-flex}
+ #octo-studio .rail button{flex:1 0 18%;flex-direction:column;padding:5px 1px}
+ #octo-studio .topic{order:3;flex-basis:100%;padding:0;border:0}
+}
+@container(max-width:430px){
+ #octo-studio .graph{column-gap:17%;padding-inline:0}
+ #octo-studio .node{padding:8px}
+ #octo-studio .node .caption,#octo-studio .node .nt{font-size:11px}
+ #octo-studio .node.origin{min-width:80%}
+ #octo-studio .node strong{font-size:13px}
+ #octo-studio .tool button{padding:6px}
+ #octo-studio .legend{gap:5px}
+ #octo-studio .flag{font-size:11px;padding:4px}
+}
+@media(pointer:coarse){#octo-studio button{min-height:44px}#octo-studio :is(input,select,textarea){font-size:16px}}

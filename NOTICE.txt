@@ -1,0 +1,15 @@
+Research Octopus / 科研八爪鱼
+https://github.com/BioPeach/ResearchOctopus
+
+The Windows package includes a Python 3.12 runtime and the PyInstaller bootloader.
+See Docs/Python.txt and Docs/PyInstaller.txt for the corresponding license notices.
+Python distribution details: https://www.python.org/
+PyInstaller sources: https://github.com/pyinstaller/pyinstaller/tree/v6.22.3
+OpenSSL 3.x (c) The OpenSSL Project Authors, Apache License 2.0. See Docs/Apache-2.0.txt.
+https://www.openssl.org/
+SQLite: https://sqlite.org/copyright.html
+The Windows package also uses Microsoft runtime components and the user's installed
+Microsoft Edge and .NET Framework. Their respective license terms apply.
+
+This distribution does not include LiteratureKing, third-party model accounts,
+research databases, or data files used in the fictional walkthrough.
