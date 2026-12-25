@@ -1,7 +1,7 @@
 <p align="center"><img width="94" alt="科研八爪鱼" src="app/web/assets/icon.png"></p>
 <h1 align="center">科研八爪鱼 · Research Octopus</h1>
 <p align="center"><b>在一张研究图谱里，找到每个结论用过的数据、脚本、结果图和组会材料。</b></p>
-<p align="center"><a href="https://github.com/BioPeach/ResearchOctopus/releases/latest">下载 Windows x64 版</a> · <a href="https://github.com/BioPeach/ResearchOctopus/releases/download/v0.2.0/WetlandDemo.zip">下载配套练习包</a> · <a href="Docs/Guide.md">使用手册</a> · <a href="app/web/demo.md">31 节点示例</a></p>
+<p align="center"><a href="https://github.com/BioPeach/ResearchOctopus/releases/latest">下载 Windows x64 版</a> · <a href="https://github.com/BioPeach/ResearchOctopus/releases/download/v0.2.0/WetlandDemo.zip">下载配套练习包</a> · <a href="Docs/Guide.md">使用手册</a> · <a href="app/web/demo.md">31 节点示例</a> · <a href="LICENSE">GNU AGPL v3.0</a></p>
 
 上次组会的峰值比是 **0.84**，这次怎么变成了 **0.82**？换过数据、改过代码，还是引用了另一张图？
 
@@ -239,4 +239,8 @@ npm install --no-save --package-lock=false playwright
 node Tests\ui.cjs
 ```
 
-测试使用 Build/test 下的隔离库、虚构数据和回环模拟服务。请在独立开发副本中构建，开发目录关闭自动安装。第三方组件说明见 [NOTICE.txt](NOTICE.txt)。
+测试使用 Build/test 下的隔离库、虚构数据和回环模拟服务。请在独立开发副本中构建，开发目录关闭自动安装。
+
+## 开源许可
+
+本项目自有代码采用 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0-only）。第三方组件保留各自的许可证，详见 [NOTICE.txt](NOTICE.txt)。

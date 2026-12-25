@@ -1,6 +1,9 @@
 Research Octopus / 科研八爪鱼
 https://github.com/BioPeach/ResearchOctopus
 
+Original project code is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). See LICENSE.
+Third-party components retain their respective licenses.
+
 The Windows package includes a Python 3.12 runtime and the PyInstaller bootloader.
 See Docs/Python.txt and Docs/PyInstaller.txt for the corresponding license notices.
 Python distribution details: https://www.python.org/
