@@ -1,4 +1,4 @@
-<p align="center"><img width="94" alt="科研八爪鱼" src="app/web/assets/icon.png"></p>
+<p align="center"><img width="94" alt="科研八爪鱼" src="https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/app/web/assets/icon.png"></p>
 <h1 align="center">科研八爪鱼 · Research Octopus</h1>
 <p align="center"><b>在一张研究图谱里，找到每个结论用过的数据、脚本、结果图和组会材料。</b></p>
 <p align="center"><a href="https://github.com/BioPeach/ResearchOctopus/releases/latest">下载 Windows x64 版</a> · <a href="https://github.com/BioPeach/ResearchOctopus/releases/download/v0.2.0/WetlandDemo.zip">下载配套练习包</a> · <a href="Docs/Guide.md">使用手册</a> · <a href="app/web/demo.md">31 节点示例</a> · <a href="LICENSE">GNU AGPL v3.0</a></p>
@@ -7,7 +7,7 @@
 
 打开“浑浊度峰值”节点，右侧的 **资料** 列出了分析脚本、输入数据、结果表、结果图、组会汇报和输出目录。点开脚本的 **版本管理**，能看到两次提交之间改了哪一行。再回到 **计划与时间线**，查看导师的原话、做过的核对和还没解决的问题。
 
-![科研八爪鱼桌面实测，研究图谱右侧的资料页关联了本地脚本、数据、表格、结果图、组会 PDF 和输出目录](Docs/files.png)
+![科研八爪鱼桌面实测，研究图谱右侧的资料页关联了本地脚本、数据、表格、结果图、组会 PDF 和输出目录](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/files.png)
 
 科研八爪鱼是面向长期研究的 Windows 本地项目管理软件。你可以从一个科学问题、一批数据或一次失败尝试出发，建立多级分支，横向对照不同方法，把几条路线汇合成一项结论。日常记录和文件管理可以离线完成，不需要接入模型。
 
@@ -83,7 +83,7 @@
 2. 第二次提交把 **本次来源** 留空，使用关联的 `paired.py`。分支填 `median`，以 `r1` 为起点，填“改用配对比中位数”，提交为 `r2`。
 3. 选择 `r1` 和 `r2`，点 **查看逐行差异**。输入仍是同一张 36 对事件表，计算峰值比的函数从 `mean` 改为 `median`。两次复算分别得到 **0.84** 和 **0.82**，峰时差与总输出比未变。
 
-![脚本逐行比较，main 分支的均值算法与 median 分支的中位数算法](Docs/diff.png)
+![脚本逐行比较，main 分支的均值算法与 median 分支的中位数算法](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/diff.png)
 
 <details>
 <summary><b>可选复算，查看输入表、两版代码和结果图</b></summary>
@@ -102,7 +102,7 @@ python scripts/paired.py
 
 [输入表](Examples/WetlandDemo/data/pairs.csv) · [均值脚本](Examples/WetlandDemo/scripts/paired_mean.py) · [中位数脚本](Examples/WetlandDemo/scripts/paired.py) · [结果表](Examples/WetlandDemo/results/summary.csv) · [组会 PDF](Examples/WetlandDemo/meeting/brief.pdf)
 
-![练习包中的组会图，36 对虚构事件按峰值比排序](Examples/WetlandDemo/results/peak.png)
+![练习包中的组会图，36 对虚构事件按峰值比排序](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Examples/WetlandDemo/results/peak.png)
 
 图和 PDF 是随包提供的静态导出，脚本只复算表格中的数值。
 
@@ -112,7 +112,7 @@ python scripts/paired.py
 
 在 `peak.png` 旁点“版本管理”，写下 **组会用图 · 对应脚本 r2、36 对事件** 并提交。图表、PDF、PPT、模型文件等用二进制快照保存，相同内容复用本地存储。可用 **锁定并冻结归档** 暂停后续提交，源文件仍能在外部软件中编辑。解冻后可以继续提交。
 
-![结果图的二进制历史，显示提交说明、大小、摘要与取回副本](Docs/frozen.png)
+![结果图的二进制历史，显示提交说明、大小、摘要与取回副本](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/frozen.png)
 
 **取回副本** 会把历史文件写入单独的 `Exports` 子目录。**恢复为新版本** 会将当时的内容另记一次提交。这两种操作都保留当前磁盘原件。顶部 **历史** 管理项目记录和图谱，文件内容要在 **版本库** 中分别提交。软件不自动推断某张图由哪段代码生成，建议在提交说明里写明对应的脚本版本和输入批次。
 
@@ -121,7 +121,7 @@ python scripts/paired.py
 
 在画布上按住 Ctrl 多选 **浑浊度峰值、峰值滞后时间、事件总输出**，点“比较”。也可以点“横向比较”后勾选节点。界面会把三个节点的目标、数据、预期、结果、结论、批注和步骤并排展示。
 
-![横向比较三个指标并保存为汇合节点](Docs/comparison.png)
+![横向比较三个指标并保存为汇合节点](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/comparison.png)
 
 本例的峰值比中位数为 0.82，峰时差中位数为 +24 分钟，总输出比中位数却是 1.00。可以写下“配对样本的峰值偏低、峰时推迟，现有结果不足以支持总量减少”，点 **保存为汇合节点**。新结论会连回三个来源节点，之后可以逐条追溯。
 
@@ -132,7 +132,7 @@ python scripts/paired.py
 - **保留不同视角。** 拖动节点调整布局，按研究路线设置颜色、宽度和工作量。用“画布”另存组会、方法比较、论文写作等布局，切换布局不会回退研究内容。
 - **把审稿意见送回分析节点。** 在“论文管理”记录期刊、稿件版本、投稿日期、返修意见和本地文件，选择对应节点。例如审稿人要求说明均值与中位数的差异，就关联到“浑浊度峰值”，从稿件记录回到两版脚本。
 
-![节点计划、导师意见和完成时间线](Docs/research.png)
+![节点计划、导师意见和完成时间线](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/research.png)
 
 <a id="project"></a>
 ## 跟着一个研究问题走完整条路线
@@ -175,12 +175,12 @@ flowchart LR
 
 字母编号是 [Markdown 样例](app/web/demo.md) 中的引用标识，画布按导入顺序显示数字。用顶部“查找”按节点名定位。进入“主要结论”浏览阶段结果，点“回到节点”核对材料和方法。
 
-![从主要结论追溯回原始节点](Docs/evidence.png)
+![从主要结论追溯回原始节点](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/evidence.png)
 
 <a id="capture"></a>
 ## 三种记录方式
 
-![参考提示词与导入](Docs/guide.png)
+![参考提示词与导入](https://gcore.jsdelivr.net/gh/BioPeach/ResearchOctopus@84ec8b5ce1d0731f41c5ca9cd8b10de412ff3243/Docs/guide.png)
 
 **手工记录**　从科学问题或数据出发。点“新分支”继续研究，“连线”表示共享依赖、比较与汇合。在右侧填写目标、预期、来源、真实结果和结论，添加自定义字段、代码目录、结果图、PPT 或文献。为每一步建立计划，执行时点“开始”，结束时点“标记完成”填写实际时间和结果。批注可以来自导师或自己。节点颜色、宽度、工作量和位置可以手动改，常用视角可以另存为布局。
 
